@@ -1,0 +1,38 @@
+[
+  {
+    "id": "activity_hotel_shibuya_1",
+    "partnerId": "partner_hotel_shibuya_001",
+    "title": "Authentic Ramen Experience in Shibuya",
+    "shortDescription": "Enjoy authentic Japanese cuisine in the heart of Shibuya. Perfect for food lovers.",
+    "category": "Food",
+    "area": "Shibuya",
+    "typicalDurationMinutes": 60,
+    "priceRangeBucket": "¥¥",
+    "tags": ["instagram-worthy", "english-friendly", "popular"],
+    "languagesSupported": ["en", "ja", "zh", "ko"]
+  },
+  {
+    "id": "activity_hotel_shibuya_2",
+    "partnerId": "partner_hotel_shibuya_001",
+    "title": "Karaoke Lounge Experience in Harajuku",
+    "shortDescription": "Experience Harajuku's vibrant nightlife scene. Great atmosphere and drinks.",
+    "category": "Nightlife",
+    "area": "Harajuku",
+    "typicalDurationMinutes": 120,
+    "priceRangeBucket": "¥¥",
+    "tags": ["group-friendly", "popular", "reservations-recommended"],
+    "languagesSupported": ["en", "ja", "ko"]
+  },
+  {
+    "id": "activity_hotel_shibuya_3",
+    "partnerId": "partner_hotel_shibuya_001",
+    "title": "Traditional Tea Ceremony in Omotesando",
+    "shortDescription": "Immerse yourself in Japanese culture and traditions in Omotesando.",
+    "category": "Culture",
+    "area": "Omotesando",
+    "typicalDurationMinutes": 90,
+    "priceRangeBucket": "¥¥¥",
+    "tags": ["traditional", "english-friendly", "reservations-recommended", "instagram-worthy"],
+    "languagesSupported": ["en", "ja", "zh", "fr"]
+  }
+]

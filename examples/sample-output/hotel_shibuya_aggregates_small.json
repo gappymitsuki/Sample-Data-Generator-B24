@@ -1,0 +1,131 @@
+[
+  {
+    "summary": {
+      "totalEvents": 127,
+      "totalQrScans": 30,
+      "totalActivityViews": 58,
+      "totalSaves": 23,
+      "totalBookingStarts": 8,
+      "totalBookings": 8,
+      "scanToViewRate": 1.93,
+      "viewToSaveRate": 0.40,
+      "saveToBookingRate": 0.35,
+      "scanToBookingRate": 0.27
+    },
+    "byNationality": [
+      {
+        "qrScans": 9,
+        "views": 18,
+        "saves": 7,
+        "bookings": 3,
+        "conversionRate": 33.33,
+        "nationality": "US"
+      },
+      {
+        "qrScans": 6,
+        "views": 11,
+        "saves": 4,
+        "bookings": 2,
+        "conversionRate": 33.33,
+        "nationality": "GB"
+      },
+      {
+        "qrScans": 5,
+        "views": 10,
+        "saves": 4,
+        "bookings": 1,
+        "conversionRate": 20.0,
+        "nationality": "AU"
+      }
+    ],
+    "byArea": [
+      {
+        "qrScans": 15,
+        "views": 28,
+        "saves": 11,
+        "bookings": 4,
+        "conversionRate": 26.67,
+        "area": "Shibuya"
+      },
+      {
+        "qrScans": 8,
+        "views": 16,
+        "saves": 7,
+        "bookings": 2,
+        "conversionRate": 25.0,
+        "area": "Harajuku"
+      },
+      {
+        "qrScans": 7,
+        "views": 14,
+        "saves": 5,
+        "bookings": 2,
+        "conversionRate": 28.57,
+        "area": "Omotesando"
+      }
+    ],
+    "byHour": [
+      {
+        "hour": "07:00",
+        "qrScans": 2,
+        "views": 4,
+        "saves": 1,
+        "bookings": 0
+      },
+      {
+        "hour": "10:00",
+        "qrScans": 3,
+        "views": 6,
+        "saves": 2,
+        "bookings": 1
+      },
+      {
+        "hour": "14:00",
+        "qrScans": 4,
+        "views": 8,
+        "saves": 3,
+        "bookings": 1
+      },
+      {
+        "hour": "19:00",
+        "qrScans": 8,
+        "views": 15,
+        "saves": 6,
+        "bookings": 3
+      },
+      {
+        "hour": "21:00",
+        "qrScans": 5,
+        "views": 10,
+        "saves": 4,
+        "bookings": 2
+      }
+    ],
+    "byChannel": [
+      {
+        "channel": "qr_landing",
+        "qrScans": 18,
+        "views": 35,
+        "bookings": 5
+      },
+      {
+        "channel": "mobile",
+        "qrScans": 8,
+        "views": 15,
+        "bookings": 2
+      },
+      {
+        "channel": "web",
+        "qrScans": 3,
+        "views": 6,
+        "bookings": 1
+      },
+      {
+        "channel": "kiosk",
+        "qrScans": 1,
+        "views": 2,
+        "bookings": 0
+      }
+    ]
+  }
+]
